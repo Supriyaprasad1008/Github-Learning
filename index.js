@@ -1,1 +1,1 @@
-// Add some stickers
+// Add some - stickers
